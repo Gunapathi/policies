@@ -1,6 +1,6 @@
 # Machi — Privacy Policy
 
-**Last Updated: November 6, 2026**
+**Last Updated: December 17, 2026**
 
 > **Privacy first:** Machi talks to your own Machi desk buddy over Bluetooth, straight from your
 > phone. There is no account, no ads and no analytics, and nothing is sent to our servers: we
@@ -56,10 +56,14 @@ phone receives:
 - The buddy sends back:
   - its status and settings;
   - when you choose to see it, a live copy of its screen, which the app shows and never stores.
-- The link is direct between your phone and your buddy; no server is involved. It is not
-  encrypted yet (encrypted pairing is planned), so a nearby device with special tools could in
-  principle read it. Use **Hide message text** if that matters to you.
-- The app keeps your buddy's Bluetooth address on your phone, to reconnect to it.
+- The link is direct between your phone and your buddy; no server is involved. It is encrypted
+  once your buddy has firmware 0.7.0 or later (pairing then asks for the code on its screen); with
+  older firmware it isn't, so a nearby device with special tools could in principle read it. Use
+  **Hide message text** if that matters to you.
+- The app keeps your buddy's Bluetooth address on your phone, to reconnect to it. With newer buddy
+  firmware it also keeps a random ID and key for that buddy, and uses them on every connection to
+  check it is the buddy you paired before sending it anything. They identify only this pairing, and
+  go nowhere but to your buddy.
 
 ### Your robots (optional): the rover, COBOT, the crawler and Wheely
 
@@ -93,7 +97,7 @@ Only on your phone, in the app's private storage:
 - your settings (buddy settings, theme, which apps may reach the buddy, your partners'
   names and genders, notification options);
 - your alarms (time, days and label);
-- the paired buddy's and robots' addresses, and when the buddy was last seen;
+- the paired buddy's and robots' addresses, when the buddy was last seen, and the buddy's random ID and key;
 - the last weather (if on).
 
 We have no copy of any of it.

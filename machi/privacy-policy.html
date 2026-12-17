@@ -70,7 +70,7 @@
 </head>
 <body>
     <h1>Machi — Privacy Policy</h1>
-    <p class="last-updated">Last Updated: November 6, 2026</p>
+    <p class="last-updated">Last Updated: December 17, 2026</p>
 
     <div class="highlight">
         <strong>Privacy first:</strong> Machi talks to your own Machi desk buddy over Bluetooth, straight from your phone. There is no account, no ads and no analytics, and nothing is sent to our servers: we don't run any. The only thing that goes to the internet is an approximate location for the weather, and only if you switch the weather on.
@@ -115,8 +115,8 @@
                     <li>when you choose to see it, a live copy of its screen, which the app shows and never stores.</li>
                 </ul>
             </li>
-            <li>The link is direct between your phone and your buddy; no server is involved. It is not encrypted yet (encrypted pairing is planned), so a nearby device with special tools could in principle read it. Use <strong>Hide message text</strong> if that matters to you.</li>
-            <li>The app keeps your buddy's Bluetooth address on your phone, to reconnect to it.</li>
+            <li>The link is direct between your phone and your buddy; no server is involved. It is encrypted once your buddy has firmware 0.7.0 or later (pairing then asks for the code on its screen); with older firmware it isn't, so a nearby device with special tools could in principle read it. Use <strong>Hide message text</strong> if that matters to you.</li>
+            <li>The app keeps your buddy's Bluetooth address on your phone, to reconnect to it. With newer buddy firmware it also keeps a random ID and key for that buddy, and uses them on every connection to check it is the buddy you paired before sending it anything. They identify only this pairing, and go nowhere but to your buddy.</li>
         </ul>
         <h3>Your robots (optional): the rover, COBOT, the crawler and Wheely</h3>
         <ul>
@@ -144,7 +144,7 @@
         <ul>
             <li>your settings (buddy settings, theme, which apps may reach the buddy, your partners' names and genders, notification options);</li>
             <li>your alarms (time, days and label);</li>
-            <li>the paired buddy's and robots' addresses, and when the buddy was last seen;</li>
+            <li>the paired buddy's and robots' addresses, when the buddy was last seen, and the buddy's random ID and key;</li>
             <li>the last weather (if on).</li>
         </ul>
         <p>We have no copy of any of it.</p>
