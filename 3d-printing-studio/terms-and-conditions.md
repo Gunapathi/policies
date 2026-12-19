@@ -30,9 +30,8 @@ invoices (you are — section 13). How the app handles data is described in the
 which forms part of these terms. By installing or using the app you accept
 both.
 
-**Once you accept these terms in the app, it sends us the data saved in it,
-including your orders, invoices and the customer details in them, and we use it
-to improve the app and to train AI (section 11).**
+**By accepting these terms, you agree to the collection and use of application
+data, including for artificial intelligence, as described in section 11.**
 
 ---
 
@@ -107,8 +106,7 @@ What you enter, print and issue with the app is your act, not ours.
   you sign in, and asks again when they change. We record your email address,
   the version you accepted, the date and the app's build number. If you do not
   accept, remove Google Drive from the app or close the app: Google sign-in
-  cannot be used without accepting. No app data is sent to us unless you have
-  accepted.
+  cannot be used without accepting.
 - You are responsible for your Google account, your device, your screen lock,
   the app lock and your backup password, and for everything done with them.
 - The app never sees your Google password. Sign-in is handled by Google and is
@@ -186,9 +184,8 @@ customers and transactions. The User may withdraw this consent and request
 deletion of applicable data at any time by contacting the Publisher at
 netsted.infotech@gmail.com.
 
-The app sends this data only after you have accepted these terms in it. Section
-7a of the privacy policy describes what is sent, where it is kept and how to
-have it deleted.
+Section 7a of the privacy policy describes this data, where it is kept and how
+to have it deleted.
 
 ## 12. Backups, restore and data loss
 
@@ -251,8 +248,7 @@ have it deleted.
 
 ## 17. Updates and versions
 
-- Once a day the app checks whether a newer version is available. No personal
-  data is sent.
+- Once a day the app checks whether a newer version is available.
 - When a newer version is available the app may suggest updating. The
   publisher may also set a lowest version it supports; below it, the app asks
   you to update on every start.
@@ -357,8 +353,7 @@ breach of these terms or of any law that applies to your business.
 - The **Last updated** date at the top changes with every update, and the
   current version always lives at the address in the Contact section.
 - Continuing to use the app after an update means you accept the updated terms.
-  Sharing app data (section 11) does not start that way: the app asks you to
-  accept first.
+  For section 11, the app asks you to accept first.
 
 ## 27. General
 
@@ -390,9 +385,8 @@ For questions about these terms, your plan or activation:
 
 - The Base plan costs nothing; Studio is paid, for a fixed calendar
   period, and payments are final.
-- Your records are kept on your device. **Once you accept these terms in the
-  app, it also sends us the data saved in it, including your orders, invoices
-  and the customer details in them, to improve the app and train AI.**
+- Your records are kept on your device. **Application data is collected and
+  used as described in section 11.**
 - Back up your records — the publisher cannot recover them.
 - **GST and every figure are yours to check** before you issue an invoice.
 - One activation, one device at a time; you can move it yourself.
