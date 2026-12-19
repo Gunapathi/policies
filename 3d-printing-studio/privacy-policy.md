@@ -3,14 +3,16 @@
 **Publisher:** NETSTED (Netsted Infotech), Trichy, Tamil Nadu, India
 **Contact:** netsted.infotech@gmail.com
 **Applies to:** 3D Printing Studio version 3.4.1 and later
-**Last updated:** 10 November 2026
+**Last updated:** 19 December 2026
 
 ---
 
-**Local first.** 3D Printing Studio stores your business data on your own
-device, and we never receive a copy of your records. Things leave your device
-only when *you* back up to your own Google Drive, share an invoice, or activate
-your account.
+**In short:** 3D Printing Studio keeps your records in a database on your own
+device. **Once you have accepted the terms in the app, it also sends us a copy
+of the data saved in it, including your orders, invoices and the customer
+details in them, and we use it to improve the app and to train AI (section
+7a).** Otherwise, things leave your device only when *you* back up to your own
+Google Drive, share an invoice, or activate your account.
 
 **This document has two parts.** Part A is the privacy policy — what the app
 stores, what leaves your device and what does not. Part B is the terms of use,
@@ -74,21 +76,20 @@ database in the app's private storage on your device:
 - **Preferences:** currency symbol, order-number prefix, dark-mode setting,
   backup schedule and feature choices.
 
-**We do NOT collect, and the app does not contain:**
+**The app does not contain:**
 
-- Any analytics, telemetry, crash-reporting or tracking SDK.
+- Any other company's analytics, telemetry, crash-reporting or tracking SDK.
 - Advertising, advertising IDs or advertising SDKs.
 - Location data.
-- Any server operated by us that receives your business data — **we have none**.
 
-The only identifier the app ever sends anywhere is the activation device
-identifier described in **section 8**, and only if you choose to activate your
-account. If you never activate, no identifier leaves your device.
+The only device identifier the app sends is the activation device identifier
+described in **section 8**, and only if you choose to activate your account. If
+you never activate, no device identifier leaves your device.
 
 The app has an "Analytics" screen. This shows *your own business figures*
 (revenue, profit, top customers, order trends) calculated on your device from
-your own records. It is not usage tracking, and nothing from it is transmitted
-anywhere.
+your own records. The screen itself sends nothing; the records behind it are
+part of the app data described in section 7a.
 
 ## 3. Your business, tax and bank details
 
@@ -96,9 +97,9 @@ To print a proper invoice, the app lets you store your own business identity —
 address, GSTIN, logo, signature, and optionally your bank account details for
 payment.
 
-- **All of it stays on your device.** It is held in the same private database
-  and the same private image folder as everything else. It is never sent to us,
-  and we never see it.
+- **It is kept on your device**, in the same private database and the same
+  private image folder as everything else. Where section 7a applies, a copy is
+  also sent to us as part of your app data.
 - **Bank details are optional and off until you add them.** A separate switch
   decides whether they are printed on invoices at all.
 - **Anything printed on an invoice goes wherever you send that invoice.** If you
@@ -113,8 +114,7 @@ This app is designed for you to record details of **other people** — your
 customers' names, phone numbers, email addresses, postal addresses and, where
 you use tax invoicing, their GSTIN.
 
-Because that information is entered by you, held on your device, and never sent
-to us, **you are the controller of that data and are responsible for it.** This
+You decide what to record about them, and **you are responsible for it.** This
 includes:
 
 - Having a lawful basis to collect and keep your customers' details.
@@ -124,10 +124,15 @@ includes:
   or delete any customer record in the app at any time.
 - Keeping your device, and any backups or exports you create, physically and
   digitally secure.
+- Where section 7a applies: telling your customers that their details are
+  shared with us and used to improve the app and train AI, and having the
+  permission the law asks for.
 
 Depending on where you operate, laws such as India's Digital Personal Data
 Protection Act or the EU/UK GDPR may place obligations on you as a business. We
 provide the tool; complying with those obligations is your responsibility.
+Where section 7a applies, we are responsible for how we keep and use the copy
+we receive.
 
 ## 5. Phone contacts — copied, never linked
 
@@ -147,8 +152,9 @@ governs the whole feature: **the app copies, it never links.**
   contact afterwards does not change it, and the app never writes back.
 - **The permission is asked at first use, never at start-up**, and declining is
   harmless — you can always type the details in instead.
-- **Nothing is transmitted.** The copied name and number live in your on-device
-  database and travel only in your own backups.
+- **Where the copy goes.** The copied name and number live in your on-device
+  database and travel in your own backups. Where section 7a applies, they are
+  also sent to us when they are part of an order, invoice or quote.
 
 ## 6. How your data is stored
 
@@ -217,6 +223,54 @@ received from Google APIs adheres to the Google API Services User Data Policy
 its Limited Use requirements. We do not transfer, sell, or use Google user data
 for advertising, and we do not allow humans to read it.
 
+Section 7a does not change this: app data is read from the app's own database
+on your device, never from your Google Drive, and information received from
+Google Drive is not used to train AI.
+
+## 7a. App data we collect, and how we use it for AI
+
+**When this applies.** Once you have signed in with Google and accepted, in the
+app, the terms and conditions dated 19 December 2026 or later. If you use the
+app without signing in, none of this is sent to us.
+
+**What we collect.** The data saved in the app. We call it **app data**:
+
+- **Orders, invoices and quotes**, complete as they are saved, with the
+  customer, business, tax and payment details in them: names, phone numbers,
+  addresses, GSTINs and the bank details kept with an invoice.
+- **Your stock and work:** filament, products, printers, prints, maintenance,
+  spare parts, spending, prices, costs and profit.
+- **Notes, reminders, tags and settings**, and items you deleted that can still
+  be recovered.
+- **Changes:** what is already in the app when collecting starts and, after
+  that, everything you add, change or delete, with its date and time.
+- **Your Google account email address**, so that we know whose app data it is.
+
+**What we never collect:** your app lock PIN, master PIN, backup password,
+Google password or sign-in tokens, your printers' access codes, and the files
+in your Google Drive.
+
+**What we use it for:** to operate, fix and improve the app; to develop, train
+and use AI models and AI features, including ones that other people use; and to
+run AI tools over it, to find patterns and prepare reports and suggestions.
+
+**Where it is kept, and who handles it.** In a database and file storage that
+Supabase hosts for us. We may also use hosting and AI services run by other
+companies. They handle app data only for us and on our instructions.
+
+**What we do not do.** We do not sell app data, use it for advertising, or show
+one user's records to another user.
+
+**How long we keep it.** For as long as we use it for these purposes, or until
+you ask us to delete it. Erasing a record in the app may not erase it from the
+app data we hold; ask us if you want it erased there too.
+
+**How to stop, or have it deleted.** Email netsted.infotech@gmail.com from the
+Google account you use in the app. We stop collecting and delete the app data
+we hold within 30 days. If your account was given Studio at no cost, it may end
+then. The records on your phone stay as they are. What an AI model has already
+learned cannot be taken back out of it.
+
 ## 8. Account activation (optional)
 
 Some features of the app are unlocked by activating your account. Activation is
@@ -262,9 +316,10 @@ and submit it yourself — opening it sends nothing, and closing it sends nothin
 If you do activate:
 
 - **You sign in with your own Google account.** We use your Google account
-  **email address only**, for two purposes: to identify which account an
-  activation belongs to (registration), and to send you a reminder when an
-  activation is coming to an end. It is not used for anything else.
+  **email address only**: to identify which account an activation belongs to
+  (registration), to send you a reminder when an activation is coming to an end
+  and, where section 7a applies, to know whose app data it is. It is not used
+  for anything else.
 - **We do not use it for marketing.** We do not send newsletters, offers or
   promotions, we do not sell or rent it, we do not share it with advertisers,
   and we do not add it to any mailing list.
@@ -291,7 +346,8 @@ If you do activate:
   not identify you.
 - **What is not sent:** none of your business data — orders, customers,
   filament, prices, bank details or invoices — is ever transmitted during an
-  activation check. Only the items listed above are.
+  activation check. Only the items listed above are. App data, where section 7a
+  applies, is sent separately.
 - **Where it is stored:** in Google Firebase (Firestore), operated by Google.
   Google's handling of it is governed by Google's Privacy Policy
   (https://policies.google.com/privacy).
@@ -331,9 +387,9 @@ only ever happens when you tap to do it. When you do:
   form, asked the first time you use that button and never at start-up.
   Read-only — the app cannot modify your contacts. See section 5. Declining is
   harmless.
-- **Internet / network state:** used only for Google Drive backup and, if you
-  activate your account, for the activation check. With neither in use, the app
-  makes no network calls of its own.
+- **Internet / network state:** used for Google Drive backup, the activation
+  check if you activate your account, the daily check for a newer version and,
+  where section 7a applies, sending your app data to us.
 - **Notifications:** to show the reminders you schedule.
 - **Exact alarms:** so a reminder fires at the time you set rather than being
   delayed, and so a scheduled automatic backup runs at its set time (12:00 AM).
@@ -360,14 +416,14 @@ SMS or call logs, and it never asks for permission to write to your contacts.
 - **Files you exported or shared** (invoices, CSV or backup files sent to other
   apps or saved elsewhere) are outside the app's control and must be deleted by
   you wherever you put them.
-- **On our side:** none of your business data — we never receive it. The only
-  record we hold is the activation record described in section 8, and you can
-  ask for that to be deleted at any time.
+- **On our side:** the activation record described in section 8 and, where
+  section 7a applies, your app data. You can ask for either to be deleted at
+  any time (section 7a says how).
 
 ## 12. Data security
 
-- **No transmission to us:** your business data never reaches a server we
-  operate, because we operate none.
+- **App data sent to us** (section 7a) is encrypted while it travels. Where
+  section 7a does not apply, your business data is not sent to us.
 - **App-private storage:** the database and your logo and signature images live
   in the app's private directory, which other apps on the device cannot read.
 - **Minimal cloud permission:** only `drive.file` — the app can never see the
@@ -401,14 +457,17 @@ corresponding feature:
   build number.
 - **Your phone's address book** — read only, and only while you are using the
   contact picker (section 5).
+- **Supabase, and other hosting and AI services** — only where section 7a
+  applies, to store and process your app data for us.
 - **Apps you share invoices or exports through** — e.g. WhatsApp or your email
   client (subject to their own privacy policies).
 
 Once a day the app checks whether a newer version is available. No personal
 data is sent.
 
-We do not sell, rent or share your data with anyone, and we do not use it for
-advertising.
+We do not sell or rent your data, and we do not use it for advertising. Where
+section 7a applies, the companies that store or process your app data do so
+only for us.
 
 ## 14. Children's privacy
 
@@ -418,21 +477,23 @@ collect data from children.
 
 ## 15. International users
 
-The app runs entirely on your device, and none of your business data is
-transferred internationally by us. If you enable Google Drive backup, or
-activate your account, the data described in sections 7 and 8 is stored in
-Google's infrastructure and Google's data-handling practices apply. Google
-operates globally, so that data may be processed outside your country.
+The app runs on your device. If you enable Google Drive backup, or activate
+your account, the data described in sections 7 and 8 is stored in Google's
+infrastructure and Google's data-handling practices apply. Where section 7a
+applies, your app data is stored and processed by the companies described
+there. These companies operate globally, so the data may be processed outside
+your country.
 
 The app's tax features are built around Indian GST. If you operate elsewhere,
 see section 18 — the figures are yours to verify in any case.
 
 ## 16. Changes to this document
 
-We may update this document from time to time — for example when the app gains a
-feature that handles data differently. Changes are reflected in the "Last
+We may update this document from time to time — for example when the app gains
+a feature that handles data differently. Changes are reflected in the "Last
 updated" date above, at the same address. Continued use of the app after a
-change constitutes acceptance of the updated document.
+change constitutes acceptance of the updated document. Collecting app data
+(section 7a) does not start that way: the app asks you to accept first.
 
 ---
 
@@ -622,10 +683,10 @@ section 8.
 
 ## 24. Backups and data loss — read this before you update
 
-**Your data lives on your device and nowhere else.** We operate no storage of
-your business records and hold no copy. If your device is lost, stolen, reset,
-damaged or replaced, **we cannot recover anything for you — we have nothing to
-recover from.** Keeping backups is entirely your responsibility.
+**The app data you share with us (section 7a) is not a backup**, and we do not
+restore records from it. If your device is lost, stolen, reset, damaged or
+replaced, **we cannot recover anything for you.** Keeping backups is entirely
+your responsibility.
 
 **Take a backup before:**
 
@@ -699,10 +760,11 @@ liability that cannot lawfully be excluded.
 ## 27. Your indemnity
 
 You agree to indemnify and hold harmless the publisher against any claim,
-demand, penalty, loss or expense (including reasonable legal costs) arising from
-your use of the app, from the documents and figures you issue with it, from the
-personal data of your customers that you record in it, or from your breach of
-this document or of any law applicable to your business.
+demand, penalty, loss or expense (including reasonable legal costs) arising
+from your use of the app, from the documents and figures you issue with it,
+from the personal data of your customers that you record in it or share with us
+through it, or from your breach of this document or of any law applicable to
+your business.
 
 ## 28. Governing law and jurisdiction
 
@@ -729,7 +791,7 @@ under the law of their place of residence.
 ## Contact
 
 For questions about this document, your data, account activation, or to request
-deletion of an activation record or a device release:
+deletion of your app data or an activation record or a device release:
 
 **Developer:** NETSTED (Netsted Infotech)
 **Email:** netsted.infotech@gmail.com
@@ -740,9 +802,12 @@ deletion of an activation record or a device release:
 
 ## Summary
 
-- Your business records stay on your device — orders, customers, filament,
-  prices, bank details and invoices are never sent to us.
-- No analytics, no tracking, no ads.
+- Your records are kept on your device. **Once you have accepted the terms in
+  the app, it also sends us the data saved in it, including your orders,
+  invoices and the customer details in them, to improve the app and train AI**
+  (section 7a).
+- You can ask us at any time to stop and to delete your app data (section 7a).
+- No ads, and we do not sell your data.
 - Contacts are read only when you use the importer, copied not linked, and never
   written to.
 - Cloud backup is optional, goes to *your* Google Drive, and uses the narrowest
@@ -763,9 +828,8 @@ deletion of an activation record or a device release:
   and the money flow are calculated from what you entered — verify anything you
   rely on (section 19). A settlement discount or a refund leaves the invoice's
   tax as issued (section 18).
-- **Back up before every update**, keep a local copy and a Drive copy, and test a
-  restore now and then — we hold no copy and cannot recover your data for you
-  (section 24).
+- **Back up before every update**, keep a local copy and a Drive copy, and test
+  a restore now and then — we cannot recover your data for you (section 24).
 - A forgotten backup password cannot be recovered; CSV/JSON exports are always
   readable — keep them safe.
 - You are responsible for the customer details you choose to store.
@@ -778,5 +842,5 @@ deletion of an activation record or a device release:
 
 ---
 
-*3D Printing Studio — Privacy Policy & Terms of Use. Last updated 10 November
+*3D Printing Studio — Privacy Policy & Terms of Use. Last updated 19 December
 2026. © NETSTED (Netsted Infotech), Trichy, Tamil Nadu, India.*

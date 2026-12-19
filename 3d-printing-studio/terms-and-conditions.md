@@ -18,7 +18,7 @@ DRAFT FOR THE PUBLISHER — this comment does not render. Delete it before publi
 **Publisher:** NETSTED (Netsted Infotech), Trichy, Tamil Nadu, India
 **Contact:** netsted.infotech@gmail.com
 **Applies to:** 3D Printing Studio version 4.0.0 and later
-**Last updated:** 10 November 2026
+**Last updated:** 19 December 2026
 
 ---
 
@@ -30,6 +30,10 @@ invoices (you are — section 13). How the app handles data is described in the
 which forms part of these terms. By installing or using the app you accept
 both.
 
+**Once you accept these terms in the app, it sends us the data saved in it,
+including your orders, invoices and the customer details in them, and we use it
+to improve the app and to train AI (section 11).**
+
 ---
 
 ## 1. About these terms
@@ -39,7 +43,7 @@ both.
 - They apply to every version of the app from 4.0.0 onward, on every device
   you use it on, whichever plan you are on.
 - If you do not accept them, do not install or use the app. If you have
-  installed it, uninstall it; your data stays on your device until you do.
+  installed it, uninstall it.
 - If you use the app on behalf of a business, you accept these terms for that
   business and confirm that you are allowed to do so.
 
@@ -47,10 +51,12 @@ both.
 
 - **App** — 3D Printing Studio, including its updates.
 - **Publisher**, **we**, **us** — NETSTED (Netsted Infotech).
-- **You** — the person, or the business, using the app.
-- **Your records** — everything you enter or create in the app: orders,
-  quotes, customers, filament, products, machines, prices, payments, invoices
-  and backups.
+- **You**, **the User** — the person, or the business, using the app.
+- **Your records** — everything you enter or create in the app: orders, quotes,
+  customers, filament, products, machines, prices, payments, invoices and
+  backups.
+- **App data** — the data described in section 11. Section 7a of the privacy
+  policy lists it.
 - **Plan** — Base or Studio, as described in section 7.
 - **Activation** — the step that puts an account on the Studio plan for a
   period (section 8).
@@ -99,9 +105,10 @@ What you enter, print and issue with the app is your act, not ours.
   needed only for Google Drive backup and for activation.
 - **To sign in with Google you must accept these terms.** The app asks before
   you sign in, and asks again when they change. We record your email address,
-  the version you accepted, the date and the app's build number. If you do
-  not accept, remove Google Drive from the app or close the app: Google
-  sign-in cannot be used without accepting. Your records stay on your device.
+  the version you accepted, the date and the app's build number. If you do not
+  accept, remove Google Drive from the app or close the app: Google sign-in
+  cannot be used without accepting. No app data is sent to us unless you have
+  accepted.
 - You are responsible for your Google account, your device, your screen lock,
   the app lock and your backup password, and for everything done with them.
 - The app never sees your Google password. Sign-in is handled by Google and is
@@ -117,6 +124,9 @@ What you enter, print and issue with the app is your act, not ours.
 - **Studio** is the paid plan. It lifts the Base limits, within the higher
   limits Studio itself has, and unlocks the capabilities marked as Studio in
   the app.
+- **Studio at no cost.** We may give Studio, for a period we set, to an account
+  we approve, without payment. Section 11 applies to it as it does to every
+  account that has accepted these terms.
 - The current limits and capabilities of each plan are shown in the app and on
   the publisher's website. They are part of these terms as they stand at the
   time.
@@ -164,23 +174,28 @@ What you enter, print and issue with the app is your act, not ours.
   figure is presented, or stop supporting older versions of the app or of
   Android, in the ordinary course of developing it.
 
-## 11. Your records stay on your device
+## 11. Application data
 
-- The app is local first. Your records are stored on your device, in the
-  app's own storage, and nowhere else unless you send them somewhere.
-- Your records leave your device only when you choose: a backup to your own
-  Google Drive, or an invoice or export you share.
-- The publisher does not host, store or have access to your records, and
-  cannot recover them for you.
-- The privacy policy describes in full what is stored, what leaves your
-  device, and when.
+**Application Data.** By accepting these Terms, the User agrees that the
+Publisher may collect, store and process data generated, entered or maintained
+through the App, including business-related information and records, for the
+purposes of operating, maintaining, improving and enhancing the App, as well as
+developing, training and using artificial intelligence technologies. The User
+acknowledges that such data may include information relating to their business,
+customers and transactions. The User may withdraw this consent and request
+deletion of applicable data at any time by contacting the Publisher at
+netsted.infotech@gmail.com.
+
+The app sends this data only after you have accepted these terms in it. Section
+7a of the privacy policy describes what is sent, where it is kept and how to
+have it deleted.
 
 ## 12. Backups, restore and data loss
 
 - **Back up before every update, and regularly.** Keep a local backup and a
   Google Drive backup, and try a restore now and then, so you know it works.
-- The publisher holds no copy of your records and cannot recover them if your
-  device is lost, reset, damaged or replaced without a backup.
+- App data you share with us is not a backup. The publisher cannot recover your
+  records if your device is lost, reset, damaged or replaced without a backup.
 - A restore replaces what is on the device with what is in the backup. Check
   that you are restoring the backup you mean to.
 - A forgotten backup password cannot be recovered by anyone. A CSV or JSON
@@ -221,6 +236,8 @@ What you enter, print and issue with the app is your act, not ours.
 - Phone contacts you import are copied into the app, never linked, and the
   app never writes to your address book.
 - Do not record more about a customer than your business needs.
+- App data (section 11) may include your customers' details. You confirm that
+  you have told them and have the permission the law asks for.
 
 ## 16. Other services the app uses
 
@@ -229,6 +246,8 @@ What you enter, print and issue with the app is your act, not ours.
   through, such as WhatsApp or your email app.
 - Each is governed by its own terms and privacy policy. The publisher does not
   control them and is not responsible for their availability or their acts.
+- For app data (section 11) we also use hosting and AI services, which handle
+  it only for us. Section 7a of the privacy policy covers them.
 
 ## 17. Updates and versions
 
@@ -259,7 +278,8 @@ What you enter, print and issue with the app is your act, not ours.
 - The app's name, design, code, text and graphics belong to the publisher or
   its licensors. These terms give you no right to use them except to use the
   app.
-- Your records belong to you.
+- Your records belong to you. Section 11 says what we may do with the app data
+  you share.
 - If you send suggestions or feedback, the publisher may use them freely,
   without owing you anything for them.
 
@@ -301,8 +321,8 @@ What you enter, print and issue with the app is your act, not ours.
 
 You agree to compensate the publisher for any claim, loss or cost arising from
 what you enter, issue or share with the app, from personal data of your
-customers that you record in it, or from your breach of these terms or of any
-law that applies to your business.
+customers that you record in it or share with us through it, or from your
+breach of these terms or of any law that applies to your business.
 
 ## 23. Suspension and termination
 
@@ -310,7 +330,7 @@ law that applies to your business.
   you want to keep your records.
 - The publisher may suspend or end an activation, or refuse a new one, if you
   breach these terms — in particular section 5 — or if the law requires it.
-- When these terms end, sections 9, 12, 13, 14, 15 and 19 to 28 continue to
+- When these terms end, sections 9, 11, 12, 13, 14, 15 and 19 to 28 continue to
   apply.
 
 ## 24. If the app is discontinued
@@ -336,8 +356,9 @@ law that applies to your business.
   feature, a plan changes or the law changes.
 - The **Last updated** date at the top changes with every update, and the
   current version always lives at the address in the Contact section.
-- Continuing to use the app after an update means you accept the updated
-  terms.
+- Continuing to use the app after an update means you accept the updated terms.
+  Sharing app data (section 11) does not start that way: the app asks you to
+  accept first.
 
 ## 27. General
 
@@ -369,8 +390,10 @@ For questions about these terms, your plan or activation:
 
 - The Base plan costs nothing; Studio is paid, for a fixed calendar
   period, and payments are final.
-- Your records stay on your device. Back them up — the publisher cannot
-  recover them.
+- Your records are kept on your device. **Once you accept these terms in the
+  app, it also sends us the data saved in it, including your orders, invoices
+  and the customer details in them, to improve the app and train AI.**
+- Back up your records — the publisher cannot recover them.
 - **GST and every figure are yours to check** before you issue an invoice.
 - One activation, one device at a time; you can move it yourself.
 - What the plans include can change; a period already paid for keeps what it
@@ -379,5 +402,5 @@ For questions about these terms, your plan or activation:
 
 ---
 
-*3D Printing Studio — Terms and Conditions. Last updated 10 November 2026.
+*3D Printing Studio — Terms and Conditions. Last updated 19 December 2026.
 © NETSTED (Netsted Infotech), Trichy, Tamil Nadu, India.*
