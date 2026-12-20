@@ -1,9 +1,7 @@
 # 3D Printing Studio — Privacy Policy & Terms of Use
-
 **Publisher:** NETSTED (Netsted Infotech), Trichy, Tamil Nadu, India
-**Contact:** netsted.infotech@gmail.com
-**Applies to:** 3D Printing Studio version 3.4.1 and later
-**Last updated:** 19 December 2026
+**Contact:** netsted.infotech@gmail.com **Applies to:** 3D Printing Studio
+version 3.4.1 and later **Last updated:** 20 December 2026
 
 ---
 
@@ -98,8 +96,9 @@ address, GSTIN, logo, signature, and optionally your bank account details for
 payment.
 
 - **It is kept on your device**, in the same private database and the same
-  private image folder as everything else. Where section 7a applies, a copy is
-  also sent to us as part of your app data.
+  private image folder as everything else. Where section 7a applies, a copy,
+  not including your logo or signature images, is also sent to us as part of
+  your app data.
 - **Bank details are optional and off until you add them.** A separate switch
   decides whether they are printed on invoices at all.
 - **Anything printed on an invoice goes wherever you send that invoice.** If you
@@ -228,10 +227,8 @@ on your device, never from your Google Drive, and information received from
 Google Drive is not used to train AI.
 
 ## 7a. App data we collect, and how we use it for AI
-
-**When this applies.** Once you have signed in with Google and accepted, in the
-app, the terms and conditions dated 19 December 2026 or later. If you use the
-app without signing in, none of this is sent to us.
+**When this applies.** Once you have accepted the terms dated 20 December 2026
+or later in the app, whether or not you sign in with Google.
 
 **What we collect.** The data saved in the app. We call it **app data**:
 
@@ -244,11 +241,13 @@ app without signing in, none of this is sent to us.
   be recovered.
 - **Changes:** what is already in the app when collecting starts and, after
   that, everything you add, change or delete, with its date and time.
-- **Your Google account email address**, so that we know whose app data it is.
-
+- **Who it belongs to:** your Google account email address if you have signed
+  in, or a random ID, which your email address replaces if you sign in later.
+**If you have not signed in,** we leave out your customers' names and contact
+details, and all bank details.
 **What we never collect:** your app lock PIN, master PIN, backup password,
-Google password or sign-in tokens, your printers' access codes, and the files
-in your Google Drive.
+Google password or sign-in tokens, your printers' access codes, your logo and
+signature images, and the files in your Google Drive.
 
 **What we use it for:** to operate, fix and improve the app; to develop, train
 and use AI models and AI features, including ones that other people use; and to
@@ -264,21 +263,19 @@ one user's records to another user.
 **How long we keep it.** For as long as we use it for these purposes, or until
 you ask us to delete it. Erasing a record in the app may not erase it from the
 app data we hold; ask us if you want it erased there too.
-
 **How to stop, or have it deleted.** Email netsted.infotech@gmail.com from the
-Google account you use in the app. We stop collecting and delete the app data
-we hold within 30 days. If your account was given Studio at no cost, it may end
-then. The records on your phone stay as they are. What an AI model has already
-learned cannot be taken back out of it.
+Google account you use in the app or, if you have not signed in, with the ID
+shown in Settings. We stop collecting and delete the app data we hold within 30
+days. You can go on using the app, and the records on your phone stay as they
+are. What an AI model has already learned cannot be taken back out of it.
 
 ## 8. Account activation (optional)
 
 Some features of the app are unlocked by activating your account. Activation is
 optional — the app is fully usable without it.
-
-Two separate things are described here, and **neither happens on its own**:
-*asking us to set an account up*, and *using an activation once you have one*.
-Until you choose to do one of them, no activation data leaves your device.
+Two separate things are described here: *asking us to set an account up*, and
+*using an activation*. Nothing about an activation leaves your device until you
+send a request or sign in with Google.
 
 ### 8a. Asking us to set an account up
 
@@ -315,6 +312,8 @@ and submit it yourself — opening it sends nothing, and closing it sends nothin
 
 If you do activate:
 
+- **It starts by itself** after you sign in with Google and accept the terms.
+  We also keep your email address in a Google Sheet of our own.
 - **You sign in with your own Google account.** We use your Google account
   **email address only**: to identify which account an activation belongs to
   (registration), to send you a reminder when an activation is coming to an end
@@ -323,12 +322,12 @@ If you do activate:
 - **We do not use it for marketing.** We do not send newsletters, offers or
   promotions, we do not sell or rent it, we do not share it with advertisers,
   and we do not add it to any mailing list.
-- **What is stored:** your email address, the activation's start and end dates,
-  what the activation includes, a **device identifier** for the device the
-  activation is used on, that device's **name** (the make and model Android
-  reports, such as “Google Pixel 7”), the app's **build number** on that
-  device (such as 28), when the activation was last moved to a device, and
-  how many device moves remain.
+- **What is stored:** your email address, the activation's start date and, if
+  it has one, its end date, what the activation includes, a **device
+  identifier** for the device the activation is used on, that device's **name**
+  (the make and model Android reports, such as “Google Pixel 7”), the app's
+  **build number** on that device (such as 28), when the activation was last
+  moved to a device, and how many device moves remain.
 - **About the device identifier:** it is the identifier Android itself provides
   to an app for the device it is installed on. It is specific to this app on
   this device — other apps receive a different value, so it cannot be used to
@@ -416,6 +415,8 @@ SMS or call logs, and it never asks for permission to write to your contacts.
 - **Files you exported or shared** (invoices, CSV or backup files sent to other
   apps or saved elsewhere) are outside the app's control and must be deleted by
   you wherever you put them.
+- **A backup saved because you did not accept the terms** stays on your phone
+  until you delete it.
 - **On our side:** the activation record described in section 8 and, where
   section 7a applies, your app data. You can ask for either to be deleted at
   any time (section 7a says how).
@@ -436,16 +437,13 @@ SMS or call logs, and it never asks for permission to write to your contacts.
   operating system is not allowed to copy the app's private database into its
   own cloud backup. The only copies of your data that leave the device are the
   ones this app makes under the rules above.
-- The app has no screen lock or biometric lock. Your device's own lock screen is
-  what protects the data on it. We recommend you use one.
+- You can lock the app with a PIN or your fingerprint.
 
 No method of storage or transmission is completely secure, and we cannot
 guarantee absolute security.
 
 ## 13. Third-party services
-
-The app uses these third-party services, and only when you choose to use the
-corresponding feature:
+The app uses these third-party services:
 
 - **Google Sign-In** and the **Google Drive API** — for optional cloud backup
   (subject to Google's Privacy Policy).
@@ -453,8 +451,8 @@ corresponding feature:
   activation, storing only your email address, the activation dates and what it
   includes, a device identifier and device name, and the app's build number
   (section 8). When you accept the terms and conditions, we record your email
-  address, the version of the terms you accepted, the date and the app's
-  build number.
+  address or, if you have not signed in, your ID, with the version you
+  accepted, the date and the app's build number.
 - **Your phone's address book** — read only, and only while you are using the
   contact picker (section 5).
 - **Supabase, and other hosting and AI services** — only where section 7a
@@ -600,11 +598,10 @@ stock levels, the investment ledger, the money flow, and the analytics screen.
   responsibility for decisions taken on the basis of them.
 
 ## 20. Invoices are documents you issue
-
-An invoice produced by the app is **your** commercial document. The publisher is
-not a party to it, does not see it, does not store it, and has no involvement in
-the transaction it records. Payment, delivery, refunds, warranties and disputes
-with your customer are entirely between you and them.
+An invoice produced by the app is **your** commercial document. The publisher
+is not a party to it. Where section 7a applies, we receive a copy of its data.
+Payment, delivery, refunds, warranties and disputes with your customer are
+entirely between you and them.
 
 Bank details printed on an invoice are the ones you entered, exactly as you
 entered them. Check them: an incorrect account number or IFSC will send your
@@ -617,10 +614,8 @@ section 8.
 
 - **The app is free to install and use.** Activation unlocks additional
   capabilities. There is no purchase inside the app.
-- **Periods run on the calendar, not on usage.** An activation covers a fixed
-  period and runs to the **end of its final day** — not to the clock time it was
-  activated at. It continues to run whether or not you open the app, and unused
-  time does not roll over or extend.
+- An activation with an end date runs to the end of that day. Unused time does
+  not roll over.
 - **One device at a time.** An activation is tied to the first device that
   claims it. A second device is refused and falls back to the capabilities
   available without activation.
@@ -638,10 +633,10 @@ section 8.
   to use, a device you no longer own, or a change to what activation
   includes. Nothing here affects any refund right you have under applicable
   law, or under the terms of any store you obtained a period through.
-- **We record when your activation began and when it ends**, so that both of us
-  can see the same thing.
-- **What we provide is activation, and only activation.** We do not host, store,
-  process or have access to your business records at any point.
+- **We record when your activation began and, if it ends, when**, so that both
+  of us can see the same thing.
+- **What we provide is activation, and only activation.** Section 7a says what
+  the app sends us and when.
 - **An activation ending takes nothing away from you.** Your records stay on
   your device, remain readable and remain editable; local backup, export,
   restore and invoice sharing keep working. Only the capabilities that require
@@ -833,14 +828,13 @@ deletion of your app data or an activation record or a device release:
 - A forgotten backup password cannot be recovered; CSV/JSON exports are always
   readable — keep them safe.
 - You are responsible for the customer details you choose to store.
-- Activation periods run to the end of their final day, cover one device at a
-  time, and are not refundable once started except where the law or the store
-  requires it (section 21).
+- An activation covers one device at a time, and is not refundable once started
+  except where the law or the store requires it (section 21).
 - What activation includes is the publisher's decision and may change — an
   activation already running keeps what it was granted until it ends
   (section 22).
 
 ---
 
-*3D Printing Studio — Privacy Policy & Terms of Use. Last updated 19 December
+*3D Printing Studio — Privacy Policy & Terms of Use. Last updated 20 December
 2026. © NETSTED (Netsted Infotech), Trichy, Tamil Nadu, India.*

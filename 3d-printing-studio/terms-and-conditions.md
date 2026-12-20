@@ -14,21 +14,18 @@ DRAFT FOR THE PUBLISHER — this comment does not render. Delete it before publi
 -->
 
 # 3D Printing Studio — Terms and Conditions
-
 **Publisher:** NETSTED (Netsted Infotech), Trichy, Tamil Nadu, India
-**Contact:** netsted.infotech@gmail.com
-**Applies to:** 3D Printing Studio version 4.0.0 and later
-**Last updated:** 19 December 2026
+**Contact:** netsted.infotech@gmail.com **Applies to:** 3D Printing Studio
+version 4.0.0 and later **Last updated:** 20 December 2026
 
 ---
-
 **Read these terms before you use the app.** They set out what you may do with
 3D Printing Studio, what the publisher provides and does not provide, how the
-Base and Studio plans work, and who is responsible for the figures on your
-invoices (you are — section 13). How the app handles data is described in the
-[privacy policy](https://gunapathi.github.io/policies/3d-printing-studio/privacy-policy.html),
-which forms part of these terms. By installing or using the app you accept
-both.
+plans work, and who is responsible for the figures on your invoices (you are —
+section 13). How the app handles data is described in the [privacy
+policy](https://gunapathi.github.io/policies/3d-printing-studio/privacy-policy.html),
+which forms part of these terms. The app asks you to accept both before you use
+it.
 
 **By accepting these terms, you agree to the collection and use of application
 data, including for artificial intelligence, as described in section 11.**
@@ -56,9 +53,8 @@ data, including for artificial intelligence, as described in section 11.**
   backups.
 - **App data** — the data described in section 11. Section 7a of the privacy
   policy lists it.
-- **Plan** — Base or Studio, as described in section 7.
-- **Activation** — the step that puts an account on the Studio plan for a
-  period (section 8).
+- **Plan** — what an account can use in the app, as described in section 7.
+- **Activation** — the step that puts an account on another plan (section 8).
 
 ## 3. Who may use the app
 
@@ -100,13 +96,12 @@ What you enter, print and issue with the app is your act, not ours.
 
 ## 6. Your account and Google sign-in
 
-- You can use the app without signing in. Signing in with a Google account is
-  needed only for Google Drive backup and for activation.
-- **To sign in with Google you must accept these terms.** The app asks before
-  you sign in, and asks again when they change. We record your email address,
-  the version you accepted, the date and the app's build number. If you do not
-  accept, remove Google Drive from the app or close the app: Google sign-in
-  cannot be used without accepting.
+- **To use the app you must accept these terms.** The app asks you, and we
+  record your acceptance.
+- **If you do not accept them,** the app saves a backup on your phone and
+  closes. Nothing is deleted, and you can accept later.
+- Signing in with Google is optional, and needed only for Google Drive backup
+  and activation. Section 11 applies either way.
 - You are responsible for your Google account, your device, your screen lock,
   the app lock and your backup password, and for everything done with them.
 - The app never sees your Google password. Sign-in is handled by Google and is
@@ -114,34 +109,30 @@ What you enter, print and issue with the app is your act, not ours.
 - Tell us at netsted.infotech@gmail.com if you believe someone else has used
   your activation.
 
-## 7. Plans: Base and Studio
+## 7. Plans
 
-- **Base** is the plan every account starts on. It costs nothing, for as
-  long as you like, with limits on how many of some things you can make — for
-  example orders a month, quotes a month, products, filaments and printers.
-- **Studio** is the paid plan. It lifts the Base limits, within the higher
-  limits Studio itself has, and unlocks the capabilities marked as Studio in
-  the app.
-- **Studio at no cost.** We may give Studio, for a period we set, to an account
-  we approve, without payment. Section 11 applies to it as it does to every
-  account that has accepted these terms.
+- **The starting plan** is the one every account begins on. It costs nothing,
+  for as long as you like, with limits on how many of some things you can make
+  — for example orders a month, quotes a month, products, filaments and
+  printers.
+- **Other plans** raise those limits and unlock more of the app.
+- We may give a plan without payment, and we decide how long it lasts.
 - The current limits and capabilities of each plan are shown in the app and on
   the publisher's website. They are part of these terms as they stand at the
   time.
 - Reaching a limit never deletes or hides anything you have already made. You
   can still open, read, export and back up all of it.
-- Some capabilities are marked with a crown but are included on the Base
+- Some capabilities are marked with a crown but are included on the starting
   plan; that marking does not mean they always will be (section 10).
 
 ## 8. Activation and devices
 
-- Activation puts an account on the Studio plan for a fixed period. It is
-  arranged with the publisher and recorded against your Google account.
-- **Periods run on the calendar, not on usage.** A period runs to the end of
-  its final day and continues whether or not you open the app. Unused time
-  does not roll over or extend.
+- Activation puts your Google account on a plan. It may start by itself after
+  you sign in, or be arranged with the publisher.
+- An activation with an end date runs to the end of that day. Unused time does
+  not roll over.
 - **One device at a time.** An activation belongs to the first device that
-  claims it. Another device is refused and stays on Base.
+  claims it. Another device is refused and stays on the starting plan.
 - **You can move an activation yourself** to a replacement device from inside
   the app. This is allowed three times; after that, a device that has just
   taken the activation keeps it for 14 days before it can be moved again. We
@@ -151,21 +142,21 @@ What you enter, print and issue with the app is your act, not ours.
 
 ## 9. Payments and refunds
 
-- There is no purchase inside the app. A Studio period is paid for directly to
-  the publisher, on the terms given when you arrange it.
+- There is no purchase inside the app. A plan you pay for is paid for directly
+  to the publisher, on the terms given when you arrange it.
 - **All payments are final and non-refundable.** Once a period has started it
   cannot be cancelled, paused, transferred or refunded, in whole or in part —
-  including for unused time, a period you forgot to use, a device you no
-  longer own, or a change to what Studio includes.
+  including for unused time, a period you forgot to use, a device you no longer
+  own, or a change to what the plan includes.
 - Nothing in this section affects any refund right you have under applicable
   law, or under the terms of any store you obtained a period through.
 
 ## 10. Changes to plans, prices and features
 
 - **The publisher decides what each plan includes.** The capabilities, the
-  limits, the length and price of a Studio period, and whether Studio is
-  offered at all may be introduced, changed, reduced or withdrawn at the
-  publisher's discretion, with or without notice.
+  limits, the length and price of a plan, and whether a plan is offered at all
+  may be introduced, changed, reduced or withdrawn at the publisher's
+  discretion, with or without notice.
 - **A period already paid for keeps what it was granted** until its end date.
   A change reaches you at your next renewal.
 - The publisher may add, change or remove features of the app, change how a
@@ -252,8 +243,8 @@ to have it deleted.
 - When a newer version is available the app may suggest updating. The
   publisher may also set a lowest version it supports; below it, the app asks
   you to update on every start.
-- An older version may stop recognising a Studio activation until it is
-  updated. Your records are not affected, and updating brings it back.
+- An older version may stop recognising an activation until it is updated. Your
+  records are not affected, and updating brings it back.
 - Back up before you update (section 12).
 
 ## 18. Internet, availability and the device's date
@@ -261,8 +252,8 @@ to have it deleted.
 - The app runs offline for day-to-day work. Backup, activation and the update
   check need a connection when they run.
 - An activated account checks in from time to time. If it cannot reach the
-  network for a long time, Studio pauses until it can. Your records are never
-  affected.
+  network for a long time, your plan pauses until it can. Your records are
+  never affected.
 - **Keep your device's date and time correct.** The app detects a clock set
   backwards and blocks use until it is corrected. Correcting it clears the
   block at once, and nothing is lost.
@@ -307,7 +298,7 @@ to have it deleted.
   omission of Google or any other service (section 16).
 - Where liability cannot lawfully be excluded, the publisher's total liability
   for all claims arising in any twelve-month period is limited to the amount
-  you actually paid for Studio in that period, or, if you paid nothing, to
+  you actually paid for a plan in that period, or, if you paid nothing, to
   **INR 1,000**.
 - Nothing in these terms excludes or limits liability for fraud, death or
   personal injury caused by negligence, or any other liability that cannot
@@ -331,7 +322,7 @@ breach of these terms or of any law that applies to your business.
 
 ## 24. If the app is discontinued
 
-- The publisher may stop offering the app or Studio. If that happens, no new
+- The publisher may stop offering the app or any plan. If that happens, no new
   activations are issued and activations in force are not renewed.
 - Your records stay on your device and can be exported at any time. That is
   why export and local backup stay on every plan.
@@ -352,8 +343,8 @@ breach of these terms or of any law that applies to your business.
   feature, a plan changes or the law changes.
 - The **Last updated** date at the top changes with every update, and the
   current version always lives at the address in the Contact section.
-- Continuing to use the app after an update means you accept the updated terms.
-  For section 11, the app asks you to accept first.
+- When a change needs your agreement, the app asks you first. Otherwise,
+  continuing to use the app means you accept the updated terms.
 
 ## 27. General
 
@@ -383,8 +374,8 @@ For questions about these terms, your plan or activation:
 
 ## Summary
 
-- The Base plan costs nothing; Studio is paid, for a fixed calendar
-  period, and payments are final.
+- You must accept these terms to use the app.
+- The starting plan costs nothing. Payments for other plans are final.
 - Your records are kept on your device. **Application data is collected and
   used as described in section 11.**
 - Back up your records — the publisher cannot recover them.
@@ -395,6 +386,5 @@ For questions about these terms, your plan or activation:
 - Indian law; the courts at Trichy.
 
 ---
-
-*3D Printing Studio — Terms and Conditions. Last updated 19 December 2026.
-© NETSTED (Netsted Infotech), Trichy, Tamil Nadu, India.*
+*3D Printing Studio — Terms and Conditions. Last updated 20 December 2026. ©
+NETSTED (Netsted Infotech), Trichy, Tamil Nadu, India.*
