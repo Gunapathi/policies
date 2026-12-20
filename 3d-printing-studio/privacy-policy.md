@@ -243,8 +243,8 @@ or later in the app, whether or not you sign in with Google.
   that, everything you add, change or delete, with its date and time.
 - **Who it belongs to:** your Google account email address if you have signed
   in, or a random ID, which your email address replaces if you sign in later.
-**If you have not signed in,** we leave out your customers' names and contact
-details, and all bank details.
+Customer, GST and bank details are optional in the app. If you do not enter
+them, we do not get them.
 **What we never collect:** your app lock PIN, master PIN, backup password,
 Google password or sign-in tokens, your printers' access codes, your logo and
 signature images, and the files in your Google Drive.
@@ -815,6 +815,7 @@ deletion of your app data or an activation record or a device release:
   what you type into it — your email, and anything optional you choose to add —
   and nothing else.
 - You can export, restore and delete everything yourself, activated or not.
+  Importing a backup file needs a Google sign-in.
 - **GST is yours to verify.** The rates, the CGST/SGST/IGST choice, the states,
   the GSTINs and every option are entered and controlled by you — check every
   invoice before you issue it. The publisher is not responsible for tax figures,

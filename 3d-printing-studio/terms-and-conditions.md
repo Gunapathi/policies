@@ -100,8 +100,8 @@ What you enter, print and issue with the app is your act, not ours.
   record your acceptance.
 - **If you do not accept them,** the app saves a backup on your phone and
   closes. Nothing is deleted, and you can accept later.
-- Signing in with Google is optional, and needed only for Google Drive backup
-  and activation. Section 11 applies either way.
+- Signing in with Google is optional, and needed only for Google Drive backup,
+  importing a backup file and activation. Section 11 applies either way.
 - You are responsible for your Google account, your device, your screen lock,
   the app lock and your backup password, and for everything done with them.
 - The app never sees your Google password. Sign-in is handled by Google and is
@@ -188,8 +188,8 @@ to have it deleted.
   that you are restoring the backup you mean to.
 - A forgotten backup password cannot be recovered by anyone. A CSV or JSON
   export is always readable — keep exports safe.
-- An activation is never stored in a backup. After a restore on a new device,
-  sign in again to bring it back.
+- An activation is never stored in a backup. On a new device, sign in with
+  Google first, then import your backup.
 
 ## 13. GST, tax and invoices — your responsibility
 
