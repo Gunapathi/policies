@@ -1,6 +1,6 @@
 # Machi — Privacy Policy
 
-**Last Updated: December 17, 2026**
+**Last Updated: December 25, 2026**
 
 > **Privacy first:** Machi talks to your own Machi desk buddy over Bluetooth, straight from your
 > phone. There is no account, no ads and no analytics, and nothing is sent to our servers: we
@@ -118,9 +118,22 @@ it.
 ## 8. Pairing QR scanner
 
 Scanning the buddy's QR code uses **Google Code Scanner**, which runs inside Google Play
-services. The app gets only the scanned link, needs no camera permission, and never sees the
-camera image. Google's privacy policy applies to Play services:
+services. The app gets only the scanned link, needs no camera permission for it, and never sees the
+scanner's camera image. Google's privacy policy applies to Play services:
 [policies.google.com/privacy](https://policies.google.com/privacy).
+
+### Helper Bot's camera (optional, off by default)
+
+Helper Bot is a face on your phone's own screen. Only if you switch **Look at me** on, and allow the
+camera, its eyes follow you:
+
+- The front camera runs only while Helper Bot's page is on screen. A dot on the page shows it is on.
+- Each picture is turned into a few numbers on your phone (whether there is a face, its direction and its
+  distance) and dropped at once. No picture or video is stored, sent or shown.
+- The numbers only move the eyes. They aren't kept and never leave your phone.
+- The app doesn't recognise who you are: it doesn't compare your face with anyone's or remember it.
+- This uses Google's MediaPipe library, which runs inside the app. We removed the part of it that
+  sends usage reports to Google.
 
 ## 9. Permissions the app asks for
 
@@ -134,6 +147,7 @@ camera image. Google's privacy policy applies to Play services:
 | Run at startup | To reconnect to your buddy after the phone restarts |
 | Alarms and reminders (exact alarms) | So your phone rings at the exact time an alarm is set for |
 | Approximate location | Only for the weather, only if you switch it on |
+| Camera | Only for Helper Bot's eyes, only if you switch **Look at me** on |
 | Internet | Only for the weather |
 
 ## 10. What we don't do
@@ -176,5 +190,6 @@ Questions about this policy or your data:
 - ✅ Talks only to your own buddy and robots, over Bluetooth
 - ✅ Only the notifications from apps you choose; message text can be hidden
 - ✅ Approximate location only for the optional weather, sent to Open-Meteo
+- ✅ Camera only for the optional Helper Bot; pictures never stored or sent
 - ✅ No account, no ads, no analytics, no servers of ours
 - ✅ Uninstalling deletes everything the app stored

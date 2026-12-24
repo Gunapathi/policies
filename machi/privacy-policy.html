@@ -70,7 +70,7 @@
 </head>
 <body>
     <h1>Machi — Privacy Policy</h1>
-    <p class="last-updated">Last Updated: December 17, 2026</p>
+    <p class="last-updated">Last Updated: December 25, 2026</p>
 
     <div class="highlight">
         <strong>Privacy first:</strong> Machi talks to your own Machi desk buddy over Bluetooth, straight from your phone. There is no account, no ads and no analytics, and nothing is sent to our servers: we don't run any. The only thing that goes to the internet is an approximate location for the weather, and only if you switch the weather on.
@@ -162,7 +162,17 @@
 
     <div class="section">
         <h2>8. Pairing QR scanner</h2>
-        <p>Scanning the buddy's QR code uses <strong>Google Code Scanner</strong>, which runs inside Google Play services. The app gets only the scanned link, needs no camera permission, and never sees the camera image. Google's privacy policy applies to Play services: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a>.</p>
+        <p>Scanning the buddy's QR code uses <strong>Google Code Scanner</strong>, which runs inside Google Play services. The app gets only the scanned link, needs no camera permission for it, and never sees the scanner's camera image. Google's privacy policy applies to Play services: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a>.</p>
+
+        <h3>Helper Bot's camera (optional, off by default)</h3>
+        <p>Helper Bot is a face on your phone's own screen. Only if you switch <strong>Look at me</strong> on, and allow the camera, its eyes follow you:</p>
+        <ul>
+            <li>The front camera runs only while Helper Bot's page is on screen. A dot on the page shows it is on.</li>
+            <li>Each picture is turned into a few numbers on your phone (whether there is a face, its direction and its distance) and dropped at once. No picture or video is stored, sent or shown.</li>
+            <li>The numbers only move the eyes. They aren't kept and never leave your phone.</li>
+            <li>The app doesn't recognise who you are: it doesn't compare your face with anyone's or remember it.</li>
+            <li>This uses Google's MediaPipe library, which runs inside the app. We removed the part of it that sends usage reports to Google.</li>
+        </ul>
     </div>
 
     <div class="section">
@@ -177,6 +187,7 @@
             <tr><td>Run at startup</td><td>To reconnect to your buddy after the phone restarts</td></tr>
             <tr><td>Alarms and reminders (exact alarms)</td><td>So your phone rings at the exact time an alarm is set for</td></tr>
             <tr><td>Approximate location</td><td>Only for the weather, only if you switch it on</td></tr>
+            <tr><td>Camera</td><td>Only for Helper Bot's eyes, only if you switch <strong>Look at me</strong> on</td></tr>
             <tr><td>Internet</td><td>Only for the weather</td></tr>
         </table>
     </div>
@@ -226,6 +237,7 @@
             <li>✅ Talks only to your own buddy and robots, over Bluetooth</li>
             <li>✅ Only the notifications from apps you choose; message text can be hidden</li>
             <li>✅ Approximate location only for the optional weather, sent to Open-Meteo</li>
+            <li>✅ Camera only for the optional Helper Bot; pictures never stored or sent</li>
             <li>✅ No account, no ads, no analytics, no servers of ours</li>
             <li>✅ Uninstalling deletes everything the app stored</li>
         </ul>
