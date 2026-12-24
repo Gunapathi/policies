@@ -98,13 +98,14 @@ Only on your phone, in the app's private storage:
   names and genders, notification options);
 - your alarms (time, days and label);
 - the paired buddy's and robots' addresses, when the buddy was last seen, and the buddy's random ID and key;
-- the last weather (if on).
+- the last weather (if on);
+- Helper Bot's daily totals of the last 7 days (if its camera is on).
 
 We have no copy of any of it.
 
 ## 6. Backups (your choice)
 
-**Backup** writes your settings and alarms to a file you choose with Android's file picker
+**Backup** writes your settings, alarms and Helper Bot's daily totals to a file you choose with Android's file picker
 (for example your Downloads or your own cloud drive). **Restore** reads such a file back. We
 never see these files.
 
@@ -130,7 +131,10 @@ camera, its eyes follow you:
 - The front camera runs only while Helper Bot's page is on screen. A dot on the page shows it is on.
 - Each picture is turned into a few numbers on your phone (whether there is a face, its direction and its
   distance) and dropped at once. No picture or video is stored, sent or shown.
-- The numbers only move the eyes. They aren't kept and never leave your phone.
+- The numbers move the eyes and count how long you sit, to tell you when to stand up. They aren't kept
+  and never leave your phone.
+- What is kept, only on your phone: for each of the last 7 days, how long you sat at the desk, how many
+  breaks you took and the longest time without one. Older days are deleted by themselves.
 - The app doesn't recognise who you are: it doesn't compare your face with anyone's or remember it.
 - This uses Google's MediaPipe library, which runs inside the app. We removed the part of it that
   sends usage reports to Google.
@@ -147,7 +151,7 @@ camera, its eyes follow you:
 | Run at startup | To reconnect to your buddy after the phone restarts |
 | Alarms and reminders (exact alarms) | So your phone rings at the exact time an alarm is set for |
 | Approximate location | Only for the weather, only if you switch it on |
-| Camera | Only for Helper Bot's eyes, only if you switch **Look at me** on |
+| Camera | Only for Helper Bot (its eyes and your sitting time), only if you switch **Look at me** on |
 | Internet | Only for the weather |
 
 ## 10. What we don't do
