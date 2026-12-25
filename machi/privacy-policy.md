@@ -99,7 +99,8 @@ Only on your phone, in the app's private storage:
 - your alarms (time, days and label);
 - the paired buddy's and robots' addresses, when the buddy was last seen, and the buddy's random ID and key;
 - the last weather (if on);
-- Helper Bot's daily totals of the last 7 days (if its camera is on).
+- Helper Bot's daily totals of the last 7 days (if its camera is on);
+- Helper Bot's measurement of your expressions, 12 numbers (only if you do it).
 
 We have no copy of any of it.
 
@@ -128,13 +129,21 @@ scanner's camera image. Google's privacy policy applies to Play services:
 Helper Bot is a face on your phone's own screen. Only if you switch **Look at me** on, and allow the
 camera, its eyes follow you:
 
-- The front camera runs only while Helper Bot's page is on screen. A dot on the page shows it is on.
+- The front camera runs only while Helper Bot's face or its **Your expressions** page is on screen. A dot on the
+  face's page shows it is on.
 - Each picture is turned into a few numbers on your phone (whether there is a face, its direction and its
   distance) and dropped at once. No picture or video is stored, sent or shown.
 - The numbers move the eyes and count how long you sit, to tell you when to stand up. They aren't kept
   and never leave your phone.
 - What is kept, only on your phone: for each of the last 7 days, how long you sat at the desk, how many
   breaks you took and the longest time without one. Older days are deleted by themselves.
+- It can also answer what your face does: a smile, talking, closed eyes and, only if you switch **React to a
+  frown** on, a frown or a sad look. This works only after you measure your own expressions on the **Your
+  expressions** page. The phone works it out from the same pictures, uses it at that moment and drops it: it isn't
+  stored, logged or sent, and the app draws no conclusion about how you feel. It doesn't listen: talking is seen
+  from the mouth moving, never heard.
+- That measurement is 12 numbers (how far your face moves for each expression). They are kept only on your phone,
+  and they are not in the backup file.
 - The app doesn't recognise who you are: it doesn't compare your face with anyone's or remember it.
 - This uses Google's MediaPipe library, which runs inside the app. We removed the part of it that
   sends usage reports to Google.
