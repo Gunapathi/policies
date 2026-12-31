@@ -1,6 +1,6 @@
 # Machi — Privacy Policy
 
-**Last Updated: December 25, 2026**
+**Last Updated: December 31, 2026**
 
 > **Privacy first:** Machi talks to your own Machi desk buddy over Bluetooth, straight from your
 > phone. There is no account, no ads and no analytics, and nothing is sent to our servers: we
@@ -65,7 +65,7 @@ phone receives:
   check it is the buddy you paired before sending it anything. They identify only this pairing, and
   go nowhere but to your buddy.
 
-### Your robots (optional): the rover, COBOT, the crawler and Wheely
+### Your robots (optional): the rover, COBOT, the crawler, Wheely and Helper Bot's stand
 
 - The app pairs a robot the same way: Android's device screen. A robot has no QR code and no pairing code.
 - It links to a robot only while that robot's page is open in the app, and sends it only what you
@@ -77,6 +77,11 @@ phone receives:
 - COBOT, the crawler and Wheely pair like the buddy (the QR and the code on their screens), so their links
   are encrypted; the rover's link isn't (it has no pairing code). A robot's link carries only its commands and
   state, nothing else of yours.
+- **Helper Bot's stand** (optional) turns the phone to you. While Helper Bot's face or the stand's
+  page is on screen, the app sends it only where to turn, its speed and its calibration. With
+  **Look at me** on, the app works out where to turn from the camera, on the phone; no picture is sent to the stand. It sends back only its position, state, firmware
+  version and calibration. Its link is encrypted: pairing asks for a code that shows on a computer
+  connected to the stand.
 - The app keeps each robot's Bluetooth address on your phone, to reconnect to it.
 
 ## 4. Location and weather (optional, off by default)
@@ -134,7 +139,7 @@ camera, its eyes follow you:
 - Each picture is turned into a few numbers on your phone (whether there is a face, its direction and its
   distance) and dropped at once. No picture or video is stored, sent or shown.
 - The numbers move the eyes and count how long you sit, to tell you when to stand up. They aren't kept
-  and never leave your phone.
+  and don't leave your phone; Helper Bot's stand, if you have one, gets only where to turn.
 - What is kept, only on your phone: for each of the last 7 days, how long you sat at the desk, how many
   breaks you took and the longest time without one. Older days are deleted by themselves.
 - It can also answer what your face does: a smile, talking, closed eyes and, only if you switch **React to a
@@ -173,7 +178,7 @@ camera, its eyes follow you:
 ## 11. Keeping and deleting your data
 
 - **On your phone:** everything stays until you change it, use **Forget buddy**, **Forget
-  rover**, **Forget COBOT**, **Forget crawler** or **Forget Wheely** (removes that pairing), clear the app's data, or uninstall the
+  rover**, **Forget COBOT**, **Forget crawler**, **Forget Wheely** or **Forget the stand** (removes that pairing), clear the app's data, or uninstall the
   app, which deletes it all.
 - **On your buddy:** the buddy keeps its own settings, alarms and current note in its memory
   until they are changed or the device is reset. COBOT, the crawler and Wheely keep their calibration the same way.
